@@ -7,7 +7,8 @@ const FRAME_DIR = "assets/frames/";
 const FRAME_NAME = (i) => `f_${String(i).padStart(4, "0")}.webp`;
 const FRAME_COUNT_FALLBACK = 145;
 const SCROLL_LENGTH = "+=380%";          // hoe lang de hero gepind blijft
-const PRODUCT_X = 0.66;                 // horizontale positie van het product op desktop (0..1)
+const PRODUCT_X = 0.67;                 // horizontale positie van het product op desktop (0..1)
+const PRODUCT_SCALE = 0.9;              // framehoogte t.o.v. schermhoogte op desktop
 const PRODUCT_URL = "https://www.evolarshop.nl/evolar-aqua4-waterdispenser";
 const UTM = "utm_source=aqua4-landing&utm_medium=referral&utm_campaign=schoolopdracht";
 
@@ -79,14 +80,27 @@ function draw(i) {
   current = i;
   const cw = canvas.width, ch = canvas.height;
   const iw = img.naturalWidth, ih = img.naturalHeight;
-  // Hoogte vullen en het product rechts van het midden zetten, zodat links ruimte is voor de tekst.
-  const h = ch * 1.02, w = h * (iw / ih);
-  const cx = cw * (cw / ch > 1.2 ? PRODUCT_X : 0.5);
-  const x = Math.round(cx - w / 2), y = Math.round((ch - h) / 2);
+  // Product iets kleiner dan schermhoogte en rechts van het midden, zodat links ruimte is voor de tekst.
+  const wide = cw / ch > 1.2;
+  const h = ch * (wide ? PRODUCT_SCALE : 1.02), w = h * (iw / ih);
+  const cx = cw * (wide ? PRODUCT_X : 0.5);
+  const x = Math.round(cx - w / 2), y = Math.round((ch - h) / 2 + ch * (wide ? 0.03 : 0));
+  // Randen buiten het frame vullen door de buitenste pixels uit te rekken: naadloze studio-achtergrond.
+  const e = 2;
+  if (y > 0) ctx.drawImage(img, 0, 0, iw, e, x, 0, w, y + 1);
+  if (y + h < ch) ctx.drawImage(img, 0, ih - e, iw, e, x, y + h - 1, w, ch - y - h + 1);
+  if (x > 0) {
+    ctx.drawImage(img, 0, 0, e, ih, 0, y, x + 1, h);
+    if (y > 0) ctx.drawImage(img, 0, 0, e, e, 0, 0, x + 1, y + 1);
+    if (y + h < ch) ctx.drawImage(img, 0, ih - e, e, e, 0, y + h - 1, x + 1, ch - y - h + 1);
+  }
+  if (x + w < cw) {
+    const rx = x + w - 1, rw = cw - rx;
+    ctx.drawImage(img, iw - e, 0, e, ih, rx, y, rw, h);
+    if (y > 0) ctx.drawImage(img, iw - e, 0, e, e, rx, 0, rw, y + 1);
+    if (y + h < ch) ctx.drawImage(img, iw - e, ih - e, e, e, rx, y + h - 1, rw, ch - y - h + 1);
+  }
   ctx.drawImage(img, x, y, w, h);
-  // Lege randen vullen door de buitenste pixelkolom van het frame uit te rekken: naadloze achtergrond.
-  if (x > 0) ctx.drawImage(img, 0, 0, 2, ih, 0, y, x + 1, h);
-  if (x + w < cw) ctx.drawImage(img, iw - 2, 0, 2, ih, x + w - 1, y, cw - (x + w) + 1, h);
 }
 
 // Scroll (0..1) naar frame. Iets meer scroll voor het moment waarop het scherm aangaat en het glas vult.
@@ -416,3 +430,8 @@ if (!reduced) {
 }
 
 window.addEventListener("load", () => ScrollTrigger.refresh());
+
+// ---------- Sfeerband parallax ----------
+if (!reduced) {
+  gsap.fromTo(".band__img", { yPercent: -6 }, { yPercent: 6, ease: "none", scrollTrigger: { trigger: ".band", start: "top bottom", end: "bottom top", scrub: true } });
+}
