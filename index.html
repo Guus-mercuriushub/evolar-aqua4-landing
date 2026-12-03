@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evolar Aqua4 · Koud, bruisend, warm &amp; stil</title>
+<meta name="description" content="De Evolar Aqua4 geeft vier soorten gefilterd water uit één apparaat: koud, bruisend, warm tot 95 °C en stil. Omgekeerde osmose, uv-lamp, touchscreen en app.">
+<meta name="theme-color" content="#14283a">
+<meta property="og:title" content="Evolar Aqua4 · Koud, bruisend, warm & stil">
+<meta property="og:description" content="Vier soorten gefilterd water uit één apparaat. Nu € 999.">
+<meta property="og:image" content="assets/img/hero-end.webp">
+<link rel="preload" href="fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232c4656'/%3E%3Cpath d='M32 12c8 11 14 18 14 26a14 14 0 0 1-28 0c0-8 6-15 14-26z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Loader: blijft staan tot alle frames van de hero-animatie geladen zijn -->
+<div class="loader" id="loader" aria-live="polite">
+  <div class="loader__drop" aria-hidden="true">
+    <svg viewBox="0 0 100 130"><defs><clipPath id="dropClip"><path d="M50 4C66 30 92 56 92 84a42 42 0 0 1-84 0C8 56 34 30 50 4z"/></clipPath></defs>
+      <path d="M50 4C66 30 92 56 92 84a42 42 0 0 1-84 0C8 56 34 30 50 4z" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+      <g clip-path="url(#dropClip)"><rect id="loaderFill" x="0" y="130" width="100" height="130" fill="#e77209"/></g>
+    </svg>
+  </div>
+  <p class="loader__pct"><span id="loaderPct">0</span>%</p>
+  <p class="loader__txt">Water wordt gefilterd…</p>
+</div>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="Evolar Aqua4, naar boven">
+    <svg viewBox="0 0 475 90" aria-hidden="true"><path fill="currentColor" d="M43.888 82.392c-3.487 1.45-7.335 2.174-11.303 2.174-6.493 0-11.904-1.69-16.473-5.072-4.569-3.38-7.695-7.97-9.138-13.766L60 55.343c-.36-5.554-1.683-10.505-4.329-14.973-2.645-4.468-6.132-7.97-10.46-10.506C40.88 27.328 35.95 26 30.54 26c-5.892 0-11.182 1.45-15.751 4.106-4.69 2.777-8.297 6.52-10.942 11.35C1.202 46.287 0 51.843 0 58c0 6.28 1.323 11.713 4.088 16.543 2.766 4.83 6.613 8.695 11.543 11.351C20.561 88.672 26.092 90 32.465 90c4.81 0 9.258-.845 13.467-2.536 3.968-1.69 7.455-4.226 10.22-7.728l-3.487-3.985c-2.404 3.019-5.29 5.192-8.777 6.641ZM17.796 34.694c3.727-2.173 7.935-3.38 12.745-3.38 4.088 0 7.936.965 11.303 2.777 3.366 1.81 6.012 4.347 8.176 7.366 2.044 3.14 3.367 6.641 3.968 10.385L6.132 61.26c-.24-1.57-.24-2.777-.24-3.743 0-4.951.962-9.54 3.126-13.525 2.044-3.984 4.93-7.124 8.778-9.298ZM154 27h-6.155L122.5 83.362 97.397 27H91l28.362 63h6.155zM199.328 85.894C204.155 88.672 209.466 90 215.5 90c5.914 0 11.224-1.328 16.052-4.106 4.827-2.656 8.569-6.52 11.345-11.35C245.552 69.713 247 64.157 247 58c0-6.038-1.448-11.592-4.103-16.423-2.776-4.83-6.518-8.694-11.345-11.471C226.724 27.449 221.414 26 215.5 26c-6.034 0-11.345 1.45-16.172 4.106-4.828 2.777-8.57 6.641-11.225 11.471C185.328 46.407 184 51.962 184 58c0 6.158 1.328 11.713 4.103 16.543 2.656 4.83 6.397 8.695 11.225 11.351Zm29.086-4.71c-3.862 2.295-8.086 3.382-12.914 3.382-4.828 0-9.172-1.087-13.034-3.381-3.863-2.174-6.88-5.313-9.052-9.419-2.173-3.985-3.259-8.574-3.259-13.766 0-5.072 1.086-9.66 3.259-13.766 2.172-3.985 5.19-7.125 9.052-9.419 3.862-2.173 8.206-3.381 13.034-3.381 4.828 0 9.052 1.208 12.914 3.381 3.862 2.294 6.88 5.434 9.052 9.419 2.172 4.106 3.379 8.694 3.379 13.766 0 5.192-1.207 9.781-3.38 13.766-2.172 4.106-5.19 7.245-9.051 9.419ZM291 0v90h6V0zM387.745 32.038C383.535 28.053 377.521 26 369.823 26c-4.811 0-9.502.845-13.832 2.415-4.45 1.57-8.18 3.743-11.307 6.52l3.007 4.348c2.646-2.415 5.774-4.347 9.623-5.796 3.849-1.45 7.818-2.174 12.028-2.174 6.014 0 10.705 1.57 13.833 4.589 3.127 3.14 4.81 7.607 4.81 13.404v5.071h-21.53c-8.18 0-14.193 1.69-17.922 4.951-3.729 3.26-5.533 7.487-5.533 12.68 0 5.434 1.925 9.78 6.014 13.041 4.09 3.381 9.623 4.951 16.6 4.951 5.292 0 9.983-.966 13.832-3.019s6.736-4.95 8.78-8.694v11.23H394v-39.97c0-7.728-2.165-13.524-6.255-17.51Zm-8.059 49.388c-3.608 2.416-8.059 3.623-13.23 3.623-5.534 0-9.864-1.087-12.871-3.502-3.127-2.415-4.57-5.675-4.57-9.781 0-3.864 1.322-7.004 4.089-9.298 2.766-2.174 7.217-3.381 13.471-3.381h21.41V70.92c-1.924 4.588-4.69 8.09-8.299 10.505ZM459.94 29.713c-4.13 2.395-7.167 5.869-9.11 10.42V26.48H445V89h6.073V56.422c0-7.665 1.943-13.774 5.951-18.085 3.887-4.312 9.474-6.588 16.519-6.588l1.457.12V26c-5.951 0-10.931 1.317-15.06 3.713Z"/></svg>
+    <span class="nav__model">Aqua<b>4</b></span>
+  </a>
+  <nav class="nav__links" aria-label="Secties">
+    <a href="#tap">Watertypen</a>
+    <a href="#filter">Filter</a>
+    <a href="#bediening">Bediening</a>
+    <a href="#reviews">Ervaringen</a>
+    <a href="#faq">Vragen</a>
+  </nav>
+  <a class="btn btn--primary btn--sm js-cta" href="https://www.evolarshop.nl/evolar-aqua4-waterdispenser" data-cta="nav">Bestel nu · € 999</a>
+</header>
+
+<main id="top">
+
+  <!-- 1. HERO: scroll-gestuurde frame-animatie (canvas + GSAP ScrollTrigger) -->
+  <section class="seq" id="seq" aria-label="Evolar Aqua4 productanimatie">
+    <div class="seq__stage" id="seqStage">
+      <canvas class="seq__canvas" id="seqCanvas" aria-hidden="true"></canvas>
+      <img class="seq__fallback" id="seqFallback" src="assets/img/hero-end.webp" alt="Evolar Aqua4 waterdispenser die bruisend water in een glas met ijs tapt" width="1600" height="900">
+      <div class="seq__vignette" aria-hidden="true"></div>
+
+      <div class="seq__copy seq__copy--1" data-step="0">
+        <p class="eyebrow eyebrow--light">Evolar Aqua4 waterdispenser</p>
+        <h1 class="display">Koud, bruisend,<br>warm <span class="amp">&amp;</span> stil.</h1>
+        <p class="lead">Vier soorten gefilterd water uit één apparaat op je aanrecht.</p>
+        <p class="scroll-hint" aria-hidden="true"><span></span>Scroll en zie hem tot leven komen</p>
+      </div>
+
+      <div class="seq__copy seq__copy--2" data-step="1">
+        <p class="eyebrow eyebrow--light">01 · Gefilterd</p>
+        <h2 class="h2">Omgekeerde osmose<br>én een uv-lamp.</h2>
+        <p class="lead">Het water wordt onder druk door een zeer fijn membraan geperst. In het watercompartiment gaat elk uur automatisch een uv-lamp aan.</p>
+      </div>
+
+      <div class="seq__copy seq__copy--3" data-step="2">
+        <p class="eyebrow eyebrow--light">02 · Precies zoals jij het wilt</p>
+        <h2 class="h2">Tik. Kies.<br>Tap.</h2>
+        <p class="lead">Watertype, temperatuur en hoeveelheid kies je op het touchscreen of in de app. 150, 300 of 500 ml, gewoon in één tik.</p>
+      </div>
+
+      <div class="seq__copy seq__copy--4" data-step="3">
+        <p class="eyebrow eyebrow--light">03 · Vervangt vier apparaten</p>
+        <h2 class="h2">Eén kraan.<br>Al je water.</h2>
+        <div class="price-card">
+          <div class="price-card__row"><span class="price">€ 999</span><s class="price-old">€ 1.199</s><span class="badge">Bespaar € 200</span></div>
+          <p class="price-card__sub">of 3× € 333 zonder rente met in3</p>
+          <a class="btn btn--primary btn--lg js-cta" href="https://www.evolarshop.nl/evolar-aqua4-waterdispenser" data-cta="hero">Bestel bij Evolar <span aria-hidden="true">→</span></a>
+          <p class="price-card__ship"><i class="dot dot--ok"></i>Vóór 20.00 besteld, vandaag nog verzonden</p>
+        </div>
+      </div>
+
+      <div class="seq__hud" aria-hidden="true">
+        <div class="seq__types">
+          <span data-t="0">Koud</span><span data-t="1">Bruisend</span><span data-t="2">Warm</span><span data-t="3">Stil</span>
+        </div>
+        <div class="seq__bar"><i id="seqBar"></i></div>
+        <span class="seq__frame" id="seqFrame">001</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. USP-balk -->
+  <section class="usps" aria-label="Voordelen bij bestellen">
+    <ul class="usps__track">
+      <li><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" /><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span><b>Vóór 20.00 besteld</b> vandaag verzonden</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"/></svg><span><b>14 dagen bedenktijd</b> en gratis retour</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>24 maanden</b> garantie</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-7h6v7"/></svg><span><b>Direct</b> bij de fabrikant</span></li>
+      <li><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span><b>3× € 333</b> zonder rente</span></li>
+    </ul>
+  </section>
+
+  <!-- 3. Interactieve tap-configurator -->
+  <section class="tap section" id="tap">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">Probeer het zelf</p>
+        <h2 class="h2">Tap je eigen glas.</h2>
+        <p class="lead lead--dark">Dit is wat je straks op het touchscreen kiest. Speel met het watertype, de temperatuur en de hoeveelheid.</p>
+      </header>
+
+      <div class="tap__grid">
+        <div class="tap__controls reveal">
+          <fieldset class="seg" id="typeSeg">
+            <legend>Watertype</legend>
+            <button type="button" data-type="koud" aria-pressed="true">Koud</button>
+            <button type="button" data-type="bruisend" aria-pressed="false">Bruisend</button>
+            <button type="button" data-type="warm" aria-pressed="false">Warm</button>
+            <button type="button" data-type="stil" aria-pressed="false">Stil</button>
+          </fieldset>
+
+          <div class="opt" data-for="koud">
+            <p class="opt__label">Koud</p>
+            <p class="opt__text">Gekoeld drinkwater met instelbare temperatuur. Er is zelfs een aparte stand voor ijskoffie.</p>
+          </div>
+          <fieldset class="opt chips" data-for="bruisend" id="fizzSeg" hidden>
+            <legend class="opt__label">Bruissterkte</legend>
+            <button type="button" data-fizz="laag" aria-pressed="true">Laag</button>
+            <button type="button" data-fizz="hoog" aria-pressed="false">Hoog</button>
+            <p class="opt__note">Werkt met een CO₂-cilinder van 360 gram (niet meegeleverd).</p>
+          </fieldset>
+          <fieldset class="opt" data-for="warm" hidden>
+            <legend class="opt__label">Temperatuur <output id="tempOut">80 °C</output></legend>
+            <input type="range" id="tempRange" min="0" max="6" step="1" value="4" aria-label="Temperatuur warm water" aria-valuetext="80 °C, groene thee">
+            <div class="temp-ticks" aria-hidden="true"><span>45</span><span>50</span><span>60</span><span>70</span><span>80</span><span>85</span><span>95</span></div>
+            <p class="opt__text" id="tempUse">Groene thee</p>
+          </fieldset>
+          <div class="opt" data-for="stil" hidden>
+            <p class="opt__label">Stil</p>
+            <p class="opt__text">Gefilterd water op kamertemperatuur, zonder verwarming of extra koeling. Tot 1000 ml in één keer, handig voor een karaf of de waterkoker van de koffiemachine.</p>
+          </div>
+
+          <fieldset class="seg seg--small" id="mlSeg">
+            <legend>Hoeveelheid</legend>
+            <button type="button" data-ml="150" aria-pressed="false">150 ml</button>
+            <button type="button" data-ml="300" aria-pressed="true">300 ml</button>
+            <button type="button" data-ml="500" aria-pressed="false">500 ml</button>
+            <button type="button" data-ml="1000" aria-pressed="false" hidden>1000 ml</button>
+          </fieldset>
+
+          <button class="btn btn--dark btn--block" type="button" id="pourBtn">Tap mijn glas <span aria-hidden="true">💧</span></button>
+        </div>
+
+        <div class="tap__visual reveal" aria-live="polite">
+          <div class="machine">
+            <div class="machine__screen"><span id="screenType">Koud</span><b id="screenVal">300 ml</b></div>
+            <div class="machine__outlets"><i class="outlet outlet--l" id="outL"></i><i class="outlet outlet--r" id="outR"></i></div>
+            <div class="stream" id="stream"></div>
+            <div class="glass" id="glass">
+              <div class="glass__liquid" id="liquid"><div class="glass__bubbles" id="bubbles"></div></div>
+              <div class="glass__ice" id="ice"><i></i><i></i><i></i></div>
+              <div class="glass__steam" id="steam"><i></i><i></i><i></i></div>
+              <div class="glass__shine"></div>
+            </div>
+            <div class="machine__tray"></div>
+          </div>
+          <p class="tap__caption" id="tapCaption">Blauw lampje links: koud water, 300 ml.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Vervangt vier apparaten -->
+  <section class="replace section section--tint" id="vervangt">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">Ruimte terug op je aanrecht</p>
+        <h2 class="h2">Eén apparaat in plaats van vier.</h2>
+      </header>
+      <div class="replace__row" id="replaceRow">
+        <div class="rcard"><svg viewBox="0 0 48 48"><path d="M12 16h22l-2 24H14z"/><path d="M34 20c5 0 6 8 0 9"/><path d="M18 16c0-4 2-6 5-6s5 2 5 6"/></svg><span>Waterkoker</span></div>
+        <div class="rcard"><svg viewBox="0 0 48 48"><rect x="14" y="6" width="20" height="36" rx="4"/><path d="M20 30h8M22 34h4"/><circle cx="24" cy="16" r="3"/></svg><span>Bruiswatermaker</span></div>
+        <div class="rcard"><svg viewBox="0 0 48 48"><path d="M12 10h22v30H12z"/><path d="M34 16h4v14h-4"/><path d="M12 18h22"/></svg><span>Waterfilterkan</span></div>
+        <div class="rcard"><svg viewBox="0 0 48 48"><path d="M20 4h8v6l3 5v27H17V15l3-5z"/><path d="M17 24h14"/></svg><span>Flessen water</span></div>
+        <div class="replace__result">
+          <img src="assets/img/front.webp" alt="Evolar Aqua4" width="600" height="600" loading="lazy">
+          <p><b>Evolar Aqua4</b> doet het allemaal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Filter -->
+  <section class="filter section section--dark" id="filter">
+    <div class="wrap filter__grid">
+      <div class="filter__copy reveal">
+        <p class="eyebrow eyebrow--light">Gefilterd met omgekeerde osmose en uv</p>
+        <h2 class="h2">Wat er niet in je glas komt.</h2>
+        <p class="lead">Water gaat onder druk door een zeer fijn membraan, zodat veel opgeloste en zwevende stoffen achterblijven. Het samengestelde filterelement is bedoeld om onder meer deze stoffen te verminderen:</p>
+        <ul class="filter__list">
+          <li><i style="--c:#c9a26b"></i>Zwevende deeltjes</li>
+          <li><i style="--c:#8fa3b3"></i>Zware metalen</li>
+          <li><i style="--c:#d36d6d"></i>Chemicaliën</li>
+          <li><i style="--c:#e8871e"></i>Microplastics</li>
+        </ul>
+        <div class="filter__status">
+          <p class="opt__label">Filterstatus in één oogopslag</p>
+          <div class="status"><span><i class="dot dot--white"></i>Wit: vol</span><span><i class="dot dot--yellow"></i>Geel: minder dan 20%</span><span><i class="dot dot--red"></i>Rood: vervangen</span></div>
+          <p class="opt__note opt__note--light">Een nieuw filter draai je er zelf in. Het exacte percentage zie je op het scherm en in de app.</p>
+        </div>
+      </div>
+      <div class="filter__viz reveal" aria-hidden="true">
+        <canvas id="filterCanvas"></canvas>
+        <div class="filter__membrane"><span>RO-membraan</span></div>
+        <div class="filter__uv"><span>uv-lamp · elk uur automatisch</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Bediening -->
+  <section class="control section" id="bediening">
+    <div class="wrap control__grid">
+      <figure class="control__media reveal">
+        <img src="assets/img/twotaps.webp" alt="Twee uitlaten van de Aqua4 die tegelijk water tappen" width="1200" height="1200" loading="lazy">
+        <img class="control__inset" src="assets/img/screen.webp" alt="Close-up van het touchscreen en de uitlaat" width="1200" height="1200" loading="lazy">
+      </figure>
+      <div class="control__copy reveal">
+        <p class="eyebrow">Touchscreen en app</p>
+        <h2 class="h2">Bedien hem met je vinger of je telefoon.</h2>
+        <p class="lead lead--dark">Via wifi koppel je de Aqua4 aan de Evolar-app of de Smart Life-app van Tuya. Warm water tap je voor de veiligheid alleen via het touchscreen.</p>
+        <ul class="ticks">
+          <li><b>Twee uitlaten met lampje</b> Blauw links voor koud en bruisend, rood rechts voor warm en kamertemperatuur.</li>
+          <li><b>Kinderslot</b> Stel je in op het scherm of in de app.</li>
+          <li><b>TDS-waarde en CO₂-status</b> Altijd zichtbaar op het scherm.</li>
+          <li><b>Zelfreiniging</b> Start je met één tik, eens per twee weken.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Reservoir of vaste aansluiting -->
+  <section class="supply section section--tint" id="aansluiting">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">Jij kiest hoe het water binnenkomt</p>
+        <h2 class="h2">Geen leiding? Geen probleem.</h2>
+      </header>
+      <div class="supply__toggle reveal" role="tablist" aria-label="Watertoevoer">
+        <button role="tab" id="tab-tank" aria-selected="true" aria-controls="panel-tank">Waterreservoir</button>
+        <button role="tab" id="tab-fixed" aria-selected="false" aria-controls="panel-fixed" tabindex="-1">Vaste aansluiting</button>
+        <i class="supply__pill" aria-hidden="true"></i>
+      </div>
+      <div class="supply__panels">
+        <div class="supply__panel" role="tabpanel" id="panel-tank" aria-labelledby="tab-tank">
+          <img src="assets/img/tank.webp" alt="Uitneembaar waterreservoir van 5 liter" width="1200" height="1200" loading="lazy">
+          <div>
+            <p class="big-num">5<small>liter</small></p>
+            <h3 class="h3">Uitneembaar reservoir</h3>
+            <p>Vul het met schoon kraanwater en klaar. Er is geen aansluiting nodig, dus de Aqua4 kan overal staan waar een geaard stopcontact is. Ververs het water regelmatig.</p>
+          </div>
+        </div>
+        <div class="supply__panel" role="tabpanel" id="panel-fixed" aria-labelledby="tab-fixed" hidden>
+          <img src="assets/img/rear.webp" alt="Achterkant van de Aqua4 met aansluitingen" width="1200" height="1200" loading="lazy">
+          <div>
+            <p class="big-num">0<small>keer bijvullen</small></p>
+            <h3 class="h3">Vaste aansluiting</h3>
+            <p>Sluit hem aan op een drinkwaterkraan en een afvoer met terugstroombeveiliging. De aansluitset met waterleiding en driewegklep zit in de doos. Waterdruk tussen 0,4 en 0,6 MPa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Afmetingen -->
+  <section class="dims section" id="afmetingen">
+    <div class="wrap dims__grid">
+      <div class="dims__copy reveal">
+        <p class="eyebrow">Compact op het aanrecht</p>
+        <h2 class="h2">Slechts 22 cm breed.</h2>
+        <p class="lead lead--dark">Smaller dan de meeste koffiemachines. Houd rondom ongeveer 10 cm vrij voor ventilatie, en hij past in de keuken, de personeelsruimte of de pantry van je B&amp;B.</p>
+        <dl class="specs">
+          <div><dt>Breedte</dt><dd><span class="count" data-to="22">0</span> cm</dd></div>
+          <div><dt>Diepte</dt><dd><span class="count" data-to="46.7" data-dec="1">0</span> cm</dd></div>
+          <div><dt>Hoogte</dt><dd><span class="count" data-to="43">0</span> cm</dd></div>
+          <div><dt>Gewicht</dt><dd><span class="count" data-to="20">0</span> kg</dd></div>
+        </dl>
+      </div>
+      <div class="dims__viz reveal">
+        <img src="assets/img/front.webp" alt="Evolar Aqua4 vooraanzicht" width="1200" height="1200" loading="lazy">
+        <svg class="dims__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="dl" d="M22 92 H82"/><path class="dl" d="M90 14 V84"/>
+        </svg>
+        <span class="dims__tag dims__tag--w">22 cm</span>
+        <span class="dims__tag dims__tag--h">43 cm</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Social proof (echte Trusted Shops-beoordelingen van de webshop) -->
+  <section class="reviews section section--tint" id="reviews">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">Ervaringen met Evolar</p>
+        <h2 class="h2"><span class="count" data-to="1275" data-sep="1">0</span> beoordelingen op Trusted Shops.</h2>
+        <p class="lead lead--dark">Wat klanten over het bestellen bij Evolar zeggen. Dit zijn beoordelingen van de webshop, niet specifiek van de Aqua4.</p>
+      </header>
+      <div class="reviews__grid">
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 van 5 sterren">★★★★★</div>
+          <blockquote>“Snelle service, geen gedoe, mooie en kwalitatief hoogwaardige producten voor reële prijzen, soepele retouropties.”</blockquote>
+          <figcaption>Geverifieerde klant · 30 november 2026</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 van 5 sterren">★★★★★</div>
+          <blockquote>“Eenvoudig bestellen en snelle levering.”</blockquote>
+          <figcaption>Geverifieerde klant · 2 december 2026</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="stars" aria-label="4 van 5 sterren">★★★★<span>★</span></div>
+          <blockquote>“Helaas paste het product niet op de gewenste plek! Evolar biedt een mooie oplossing en haalt het product kosteloos weer op!”</blockquote>
+          <figcaption>Geverifieerde klant · 1 december 2026</figcaption>
+        </figure>
+      </div>
+      <p class="reviews__src">Bron: <a href="https://www.trustedshops.nl/verkopersbeoordeling/info_X03898AA96CC8B723C9F6FEBF10AED221.html" target="_blank" rel="noopener">Trusted Shops-profiel van Evolar</a>, opgehaald op 3 december 2026.</p>
+    </div>
+  </section>
+
+  <!-- 10. Bezwaren wegnemen -->
+  <section class="faq section" id="faq">
+    <div class="wrap faq__grid">
+      <div class="faq__intro reveal">
+        <p class="eyebrow">Zonder twijfel bestellen</p>
+        <h2 class="h2">Goede vragen.<br>Eerlijke antwoorden.</h2>
+        <ul class="guarantees">
+          <li><b>14 dagen</b> bedenktijd en gratis retourneren</li>
+          <li><b>24 maanden</b> garantie</li>
+          <li><b>Gratis</b> verzending vanaf € 50</li>
+        </ul>
+      </div>
+      <div class="faq__list reveal">
+        <details><summary>Heb ik een wateraansluiting nodig?</summary><p>Nee. Je kunt het uitneembare reservoir van 5 liter met de hand vullen. Wil je nooit meer bijvullen, dan sluit je hem vast aan op de waterleiding. De aansluitset zit erbij.</p></details>
+        <details><summary>Zit er een CO₂-cilinder bij?</summary><p>Nee. Voor bruisend water plaats je zelf een CO₂-cilinder van 360 gram. Koud, warm en stil water werken zonder cilinder.</p></details>
+        <details><summary>Past hij onder mijn keukenkastjes?</summary><p>De Aqua4 is 43 cm hoog, 22 cm breed en 46,7 cm diep. Houd rondom ongeveer 10 cm vrij voor ventilatie en onderhoud.</p></details>
+        <details><summary>Hoe weet ik wanneer het filter op is?</summary><p>Bovenaan het scherm zie je de filterstatus: wit is vol, geel betekent minder dan 20 procent, rood betekent vervangen. Het exacte percentage staat in het menu en de app. Een nieuw filter draai je er zelf in.</p></details>
+        <details><summary>Is warm water veilig met kinderen in huis?</summary><p>Er zit een kinderslot op dat je via het scherm of de app instelt. Warm water kun je bovendien alleen via het touchscreen tappen, niet via de app.</p></details>
+        <details><summary>Wat zit er in de doos?</summary><p>De Aqua4, één waterfilter, een aansluitset (waterleiding en driewegklep), twee afsluitdoppen voor gebruik met het reservoir en een handleiding.</p></details>
+        <details><summary>Kan ik gespreid betalen?</summary><p>Ja, met in3 betaal je in 3 delen van € 333, zonder rente. Je kunt ook betalen met iDEAL | Wero, creditcard, PayPal, Klarna, Bancontact of Apple Pay.</p></details>
+        <details><summary>Waar moet ik op letten bij het installeren?</summary><p>Laat hem na vervoer minstens 24 uur rechtop staan voor je hem aanzet. Gebruik een eigen geaard stopcontact (10 A) binnen 1,8 meter, dus geen stekkerdoos. Start de zelfreiniging voor het eerste gebruik.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Slot-CTA -->
+  <section class="final" id="bestel">
+    <div class="final__bg" aria-hidden="true"><img src="assets/img/hero-end.webp" alt="" width="1600" height="900" loading="lazy"></div>
+    <div class="wrap final__inner reveal">
+      <p class="eyebrow eyebrow--light">Evolar Aqua4</p>
+      <h2 class="display display--sm">Vanavond al<br>bruisend water.</h2>
+      <p class="lead">Bestel vóór 20.00 uur en hij gaat vandaag nog de deur uit.</p>
+      <div class="price-card price-card--center">
+        <div class="price-card__row"><span class="price">€ 999</span><s class="price-old">€ 1.199</s></div>
+        <p class="price-card__sub">of 3× € 333 zonder rente</p>
+        <a class="btn btn--primary btn--lg js-cta" href="https://www.evolarshop.nl/evolar-aqua4-waterdispenser" data-cta="final">Bestel de Aqua4 bij Evolar <span aria-hidden="true">→</span></a>
+        <ul class="paylogos" aria-label="Betaalmethoden"><li>iDEAL | Wero</li><li>in3</li><li>Klarna</li><li>PayPal</li><li>Visa</li><li>Apple Pay</li></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>Conceptlandingspagina gemaakt als schoolopdracht. Dit is geen officiële website van Evolar. Productinformatie, prijzen en productfoto's komen van <a href="https://www.evolarshop.nl/evolar-aqua4-waterdispenser">evolarshop.nl</a> (stand 3 december 2026). De beelden in de scroll-animatie zijn met AI gemaakt op basis van de echte productfoto.</p>
+  </div>
+</footer>
+
+<!-- Sticky koopbalk -->
+<div class="buybar" id="buybar">
+  <img src="assets/img/front.webp" alt="" width="48" height="48">
+  <div class="buybar__txt"><b>Evolar Aqua4</b><span>€ 999 <s>€ 1.199</s></span></div>
+  <a class="btn btn--primary btn--sm js-cta" href="https://www.evolarshop.nl/evolar-aqua4-waterdispenser" data-cta="buybar">Bestellen</a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -2,16 +2,17 @@
   "images": {
     "front": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_14.png",
     "kitchen": "https://www.evolarshop.nl/media/catalog/product/s/f/sfeerbeeld_aqua4_2.jpg",
-    "ice": "https://www.evolarshop.nl/media/catalog/product/s/f/sfeerbeeld_aqua4_5.png",
-    "tea": "https://www.evolarshop.nl/media/catalog/product/s/f/sfeerbeeld_aqua4_6.png",
-    "screen": "https://www.evolarshop.nl/media/catalog/product/s/f/sfeerbeeld_aqua4_7.png",
-    "pour": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_10.png",
-    "tap": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_11.png",
-    "co2": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_12.png",
-    "touch": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_13.png",
-    "reservoir": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_5.png",
-    "outlets": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_6.png",
-    "side": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_3.png"
+    "warm": "https://www.evolarshop.nl/media/catalog/product/s/f/sfeerbeeld_aqua4_5.png",
+    "glass": "https://www.evolarshop.nl/media/catalog/product/s/f/sfeerbeeld_aqua4_6.png",
+    "twotaps": "https://www.evolarshop.nl/media/catalog/product/s/f/sfeerbeeld_aqua4_7.png",
+    "co2": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_10.png",
+    "screen": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_11.png",
+    "rear": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_12.png",
+    "co2side": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_13.png",
+    "co2door": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_5.png",
+    "lid": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_6.png",
+    "tank": "https://www.evolarshop.nl/media/catalog/product/w/a/waterdispenser_3.png"
   },
-  "video": ""
+  "video": "https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261203_133825_0e96fa9d-cf53-4022-bb24-5d0265180966.mp4",
+  "fps": 24
 }
